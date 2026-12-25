@@ -1,0 +1,7 @@
+family,dataset,protocol,pred_len,split,proposed,baseline,dm_stat,p_value,mean_mae_diff,n_origins,l_dm,bh_q_value,sig_q05,sig_q01,proposed_better_q05
+proto_c,ptprosumer_15m,C,4,seen,desolar_dag,dag,-0.1413,0.8876784811427443,-0.00016,588,1,0.8876784811427443,False,False,False
+proto_c,ptprosumer_15m,C,4,seen,desolar_dag,dag_large,-1.4528,0.14681972124415887,-0.00156,588,1,0.2202295818662383,False,False,False
+proto_c,ptprosumer_15m,C,4,seen,desolar_dag,lightgbm,1.5366,0.1249407915313286,0.00257,588,1,0.2202295818662383,False,False,False
+proto_c,ptprosumer_15m,C,4,seen,desolar_dag,srsnet,-3.2307,0.001304076202485936,-0.00519,588,1,0.003912228607457808,True,True,True
+proto_c,ptprosumer_15m,C,4,seen,desolar_dag,tide,-5.0821,5.024772010525653e-07,-0.00985,588,1,3.014863206315392e-06,True,True,True
+proto_c,ptprosumer_15m,C,4,seen,desolar_dag,timexer,-0.8229,0.41088202108413774,-0.00098,588,1,0.4930584253009653,False,False,False

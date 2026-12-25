@@ -1,0 +1,13 @@
+family,dataset,protocol,pred_len,split,proposed,baseline,dm_stat,p_value,mean_mae_diff,n_origins,l_dm,bh_q_value,sig_q05,sig_q01,proposed_better_q05
+ablations,ptprosumer_1h,A,24,seen,desolar_dag,desolar_dag_temp_derate,0.6056,0.5450476585725834,0.0002,585,4,0.6540571902871001,False,False,False
+ablations,ptprosumer_1h,A,24,seen,desolar_dag,desolar_dag_wo_bottleneck,-3.7829,0.00017099432074362052,-0.00179,585,4,0.00041038636978468925,True,True,True
+ablations,ptprosumer_1h,A,24,seen,desolar_dag,desolar_dag_wo_decorr,3.2782,0.00110663271646325,0.00025,585,4,0.001659949074694875,True,True,False
+ablations,ptprosumer_1h,A,24,seen,desolar_dag,desolar_dag_wo_history_desolarize,-5.9278,5.252273362374288e-09,-0.00442,585,4,6.302728034849145e-08,True,True,True
+ablations,ptprosumer_1h,A,24,seen,desolar_dag,desolar_dag_wo_identloss,3.3995,0.000721212146014151,0.00089,585,4,0.0012363636788814017,True,True,False
+ablations,ptprosumer_1h,A,24,seen,desolar_dag,desolar_dag_wo_nonneg,3.5808,0.00037107656474661007,0.00102,585,4,0.0007421531294932201,True,True,False
+ablations,ptprosumer_1h,A,168,seen,desolar_dag,desolar_dag_temp_derate,-0.1463,0.8837478814715486,-8e-05,561,28,0.9640885979689621,False,False,False
+ablations,ptprosumer_1h,A,168,seen,desolar_dag,desolar_dag_wo_bottleneck,-3.8014,0.00015964871188142696,-0.00291,561,28,0.00041038636978468925,True,True,True
+ablations,ptprosumer_1h,A,168,seen,desolar_dag,desolar_dag_wo_decorr,-0.0434,0.9654251681823853,-1e-05,561,28,0.9654251681823853,False,False,False
+ablations,ptprosumer_1h,A,168,seen,desolar_dag,desolar_dag_wo_history_desolarize,-0.8846,0.3767713490400221,-0.00125,561,28,0.5023617987200294,False,False,False
+ablations,ptprosumer_1h,A,168,seen,desolar_dag,desolar_dag_wo_identloss,3.9655,8.27422185386461e-05,0.00136,561,28,0.0003309688741545844,True,True,False
+ablations,ptprosumer_1h,A,168,seen,desolar_dag,desolar_dag_wo_nonneg,4.8533,1.5764119355050968e-06,0.00173,561,28,9.45847161303058e-06,True,True,False

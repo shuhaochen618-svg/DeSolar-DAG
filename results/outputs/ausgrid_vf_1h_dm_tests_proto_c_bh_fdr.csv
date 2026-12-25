@@ -1,0 +1,7 @@
+family,dataset,protocol,pred_len,split,proposed,baseline,dm_stat,p_value,mean_mae_diff,n_origins,l_dm,bh_q_value,sig_q05,sig_q01,proposed_better_q05
+proto_c,ausgrid_vf_1h,C,24,seen,desolar_dag,dag,-1.1259,0.26052730372913074,-0.02345,873,4,0.31263276447495686,False,False,False
+proto_c,ausgrid_vf_1h,C,24,seen,desolar_dag,dag_large,-1.4046,0.16048978900759792,-0.02935,873,4,0.24073468351139687,False,False,False
+proto_c,ausgrid_vf_1h,C,24,seen,desolar_dag,lightgbm,0.3104,0.7563350701111031,0.01099,873,4,0.7563350701111031,False,False,False
+proto_c,ausgrid_vf_1h,C,24,seen,desolar_dag,srsnet,-6.9463,7.3330168930832e-12,-0.30045,873,4,2.19990506792496e-11,True,True,True
+proto_c,ausgrid_vf_1h,C,24,seen,desolar_dag,tide,-4.0271,6.139108080553338e-05,-0.15344,873,4,0.00012278216161106675,True,True,True
+proto_c,ausgrid_vf_1h,C,24,seen,desolar_dag,timexer,-7.6853,4.107651491201474e-14,-0.37063,873,4,2.4645908947208847e-13,True,True,True

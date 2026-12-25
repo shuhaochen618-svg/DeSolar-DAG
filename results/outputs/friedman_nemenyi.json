@@ -1,0 +1,230 @@
+{
+  "primary_key": "primary_mae",
+  "primary_mae": {
+    "n_settings": 20,
+    "n_models": 11,
+    "avg_ranks": {
+      "dag": 4.9,
+      "dag_large": 5.55,
+      "desolar_dag": 2.5,
+      "dlinear": 9.7,
+      "itransformer": 4.85,
+      "lightgbm": 7.5,
+      "patchtst": 4.65,
+      "srsnet": 8.2,
+      "tide": 6.2,
+      "timekan": 7.5,
+      "timexer": 4.45
+    },
+    "ranked_models": [
+      {
+        "model": "desolar_dag",
+        "avg_rank": 2.5
+      },
+      {
+        "model": "timexer",
+        "avg_rank": 4.45
+      },
+      {
+        "model": "patchtst",
+        "avg_rank": 4.65
+      },
+      {
+        "model": "itransformer",
+        "avg_rank": 4.85
+      },
+      {
+        "model": "dag",
+        "avg_rank": 4.9
+      },
+      {
+        "model": "dag_large",
+        "avg_rank": 5.55
+      },
+      {
+        "model": "tide",
+        "avg_rank": 6.2
+      },
+      {
+        "model": "lightgbm",
+        "avg_rank": 7.5
+      },
+      {
+        "model": "timekan",
+        "avg_rank": 7.5
+      },
+      {
+        "model": "srsnet",
+        "avg_rank": 8.2
+      },
+      {
+        "model": "dlinear",
+        "avg_rank": 9.7
+      }
+    ],
+    "friedman_chi2": 76.8727,
+    "friedman_p_value": 2.05308003163351e-12,
+    "iman_davenport_F": 11.8624,
+    "iman_davenport_p_value": 8.509681873564056e-16,
+    "perfect_concordance": false,
+    "nemenyi_cd_05": 3.3758,
+    "nemenyi_cd_10": 3.1231,
+    "alpha": 0.05,
+    "is_primary": true,
+    "role": "primary",
+    "settings": [
+      "ausgrid_vf_1h_H24_MAE_mean",
+      "ausgrid_vf_1h_H48_MAE_mean",
+      "ausgrid_vf_1h_H96_MAE_mean",
+      "ausgrid_vf_1h_H168_MAE_mean",
+      "feederbw_15m_H4_MAE_mean",
+      "feederbw_15m_H16_MAE_mean",
+      "feederbw_15m_H32_MAE_mean",
+      "feederbw_15m_H96_MAE_mean",
+      "feederbw_1h_H24_MAE_mean",
+      "feederbw_1h_H48_MAE_mean",
+      "feederbw_1h_H96_MAE_mean",
+      "feederbw_1h_H168_MAE_mean",
+      "ptprosumer_15m_H4_MAE_mean",
+      "ptprosumer_15m_H16_MAE_mean",
+      "ptprosumer_15m_H32_MAE_mean",
+      "ptprosumer_15m_H96_MAE_mean",
+      "ptprosumer_1h_H24_MAE_mean",
+      "ptprosumer_1h_H48_MAE_mean",
+      "ptprosumer_1h_H96_MAE_mean",
+      "ptprosumer_1h_H168_MAE_mean"
+    ]
+  },
+  "all_key_slices": {
+    "n_settings": 56,
+    "n_models": 11,
+    "avg_ranks": {
+      "dag": 6.7143,
+      "dag_large": 7.2857,
+      "desolar_dag": 2.8929,
+      "dlinear": 8.8482,
+      "itransformer": 4.4911,
+      "lightgbm": 7.5357,
+      "patchtst": 5.1875,
+      "srsnet": 6.75,
+      "tide": 5.4911,
+      "timekan": 6.3571,
+      "timexer": 4.4464
+    },
+    "ranked_models": [
+      {
+        "model": "desolar_dag",
+        "avg_rank": 2.8929
+      },
+      {
+        "model": "timexer",
+        "avg_rank": 4.4464
+      },
+      {
+        "model": "itransformer",
+        "avg_rank": 4.4911
+      },
+      {
+        "model": "patchtst",
+        "avg_rank": 5.1875
+      },
+      {
+        "model": "tide",
+        "avg_rank": 5.4911
+      },
+      {
+        "model": "timekan",
+        "avg_rank": 6.3571
+      },
+      {
+        "model": "dag",
+        "avg_rank": 6.7143
+      },
+      {
+        "model": "srsnet",
+        "avg_rank": 6.75
+      },
+      {
+        "model": "dag_large",
+        "avg_rank": 7.2857
+      },
+      {
+        "model": "lightgbm",
+        "avg_rank": 7.5357
+      },
+      {
+        "model": "dlinear",
+        "avg_rank": 8.8482
+      }
+    ],
+    "friedman_chi2": 145.539,
+    "friedman_p_value": 3.078925370897384e-26,
+    "iman_davenport_F": 19.3134,
+    "iman_davenport_p_value": 1.337859535764328e-30,
+    "perfect_concordance": false,
+    "nemenyi_cd_05": 2.0174,
+    "nemenyi_cd_10": 1.8664,
+    "alpha": 0.05,
+    "is_primary": false,
+    "role": "secondary_sensitivity_correlated_slices",
+    "settings": [
+      "ausgrid_vf_1h_H24_MAE_mean",
+      "ausgrid_vf_1h_H24_Flip_MAE_S2C_mean",
+      "ausgrid_vf_1h_H48_MAE_mean",
+      "ausgrid_vf_1h_H48_Flip_MAE_S2C_mean",
+      "ausgrid_vf_1h_H96_MAE_mean",
+      "ausgrid_vf_1h_H96_Flip_MAE_S2C_mean",
+      "ausgrid_vf_1h_H168_MAE_mean",
+      "ausgrid_vf_1h_H168_Flip_MAE_S2C_mean",
+      "feederbw_15m_H4_MAE_mean",
+      "feederbw_15m_H4_Flip_MAE_S2C_mean",
+      "feederbw_15m_H4_Unseen_MAE_mean",
+      "feederbw_15m_H4_Unseen_Flip_MAE_S2C_mean",
+      "feederbw_15m_H16_MAE_mean",
+      "feederbw_15m_H16_Flip_MAE_S2C_mean",
+      "feederbw_15m_H16_Unseen_MAE_mean",
+      "feederbw_15m_H16_Unseen_Flip_MAE_S2C_mean",
+      "feederbw_15m_H32_MAE_mean",
+      "feederbw_15m_H32_Flip_MAE_S2C_mean",
+      "feederbw_15m_H32_Unseen_MAE_mean",
+      "feederbw_15m_H32_Unseen_Flip_MAE_S2C_mean",
+      "feederbw_15m_H96_MAE_mean",
+      "feederbw_15m_H96_Flip_MAE_S2C_mean",
+      "feederbw_15m_H96_Unseen_MAE_mean",
+      "feederbw_15m_H96_Unseen_Flip_MAE_S2C_mean",
+      "feederbw_1h_H24_MAE_mean",
+      "feederbw_1h_H24_Flip_MAE_S2C_mean",
+      "feederbw_1h_H24_Unseen_MAE_mean",
+      "feederbw_1h_H24_Unseen_Flip_MAE_S2C_mean",
+      "feederbw_1h_H48_MAE_mean",
+      "feederbw_1h_H48_Flip_MAE_S2C_mean",
+      "feederbw_1h_H48_Unseen_MAE_mean",
+      "feederbw_1h_H48_Unseen_Flip_MAE_S2C_mean",
+      "feederbw_1h_H96_MAE_mean",
+      "feederbw_1h_H96_Flip_MAE_S2C_mean",
+      "feederbw_1h_H96_Unseen_MAE_mean",
+      "feederbw_1h_H96_Unseen_Flip_MAE_S2C_mean",
+      "feederbw_1h_H168_MAE_mean",
+      "feederbw_1h_H168_Flip_MAE_S2C_mean",
+      "feederbw_1h_H168_Unseen_MAE_mean",
+      "feederbw_1h_H168_Unseen_Flip_MAE_S2C_mean",
+      "ptprosumer_15m_H4_MAE_mean",
+      "ptprosumer_15m_H4_Flip_MAE_S2C_mean",
+      "ptprosumer_15m_H16_MAE_mean",
+      "ptprosumer_15m_H16_Flip_MAE_S2C_mean",
+      "ptprosumer_15m_H32_MAE_mean",
+      "ptprosumer_15m_H32_Flip_MAE_S2C_mean",
+      "ptprosumer_15m_H96_MAE_mean",
+      "ptprosumer_15m_H96_Flip_MAE_S2C_mean",
+      "ptprosumer_1h_H24_MAE_mean",
+      "ptprosumer_1h_H24_Flip_MAE_S2C_mean",
+      "ptprosumer_1h_H48_MAE_mean",
+      "ptprosumer_1h_H48_Flip_MAE_S2C_mean",
+      "ptprosumer_1h_H96_MAE_mean",
+      "ptprosumer_1h_H96_Flip_MAE_S2C_mean",
+      "ptprosumer_1h_H168_MAE_mean",
+      "ptprosumer_1h_H168_Flip_MAE_S2C_mean"
+    ],
+    "note": "Secondary diagnostic stacking correlated slices from identical runs; report primary_mae (N=20) as primary."
+  }
+}

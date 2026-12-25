@@ -1,0 +1,13 @@
+family,dataset,protocol,pred_len,split,proposed,baseline,dm_stat,p_value,mean_mae_diff,n_origins,l_dm,bh_q_value,sig_q05,sig_q01,proposed_better_q05
+ablations,ausgrid_vf_1h,A,24,seen,desolar_dag,desolar_dag_temp_derate,2.8598,0.004340021615896303,0.02441,873,4,0.05208025939075564,False,False,False
+ablations,ausgrid_vf_1h,A,24,seen,desolar_dag,desolar_dag_wo_bottleneck,0.6258,0.5316184808355434,0.00723,873,4,0.6379421770026521,False,False,False
+ablations,ausgrid_vf_1h,A,24,seen,desolar_dag,desolar_dag_wo_decorr,-0.522,0.6018053832070096,-0.00093,873,4,0.6565149634985559,False,False,False
+ablations,ausgrid_vf_1h,A,24,seen,desolar_dag,desolar_dag_wo_history_desolarize,1.2341,0.21751248418751978,0.01864,873,4,0.43502496837503957,False,False,False
+ablations,ausgrid_vf_1h,A,24,seen,desolar_dag,desolar_dag_wo_identloss,0.9486,0.34309219565393745,0.00512,873,4,0.5655727529585809,False,False,False
+ablations,ausgrid_vf_1h,A,24,seen,desolar_dag,desolar_dag_wo_nonneg,0.8838,0.37704850197238726,0.00183,873,4,0.5655727529585809,False,False,False
+ablations,ausgrid_vf_1h,A,168,seen,desolar_dag,desolar_dag_temp_derate,-0.1496,0.8810799198539206,-0.00055,849,28,0.8810799198539206,False,False,False
+ablations,ausgrid_vf_1h,A,168,seen,desolar_dag,desolar_dag_wo_bottleneck,-0.7936,0.42765227816803475,-0.01046,849,28,0.5702030375573797,False,False,False
+ablations,ausgrid_vf_1h,A,168,seen,desolar_dag,desolar_dag_wo_decorr,1.4304,0.1529729222425912,0.00823,849,28,0.3671350133822189,False,False,False
+ablations,ausgrid_vf_1h,A,168,seen,desolar_dag,desolar_dag_wo_history_desolarize,-1.8019,0.07191992311059058,-0.02438,849,28,0.3671350133822189,False,False,False
+ablations,ausgrid_vf_1h,A,168,seen,desolar_dag,desolar_dag_wo_identloss,1.4365,0.15123821475360835,0.00401,849,28,0.3671350133822189,False,False,False
+ablations,ausgrid_vf_1h,A,168,seen,desolar_dag,desolar_dag_wo_nonneg,1.6728,0.09473163254886426,0.01061,849,28,0.3671350133822189,False,False,False

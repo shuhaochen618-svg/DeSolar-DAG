@@ -1,0 +1,11 @@
+# Python 3.11 or 3.12 recommended. Install a suitable PyTorch build first for CUDA.
+-r requirements-checks.txt
+lightgbm>=4.5,<5
+scikit-learn>=1.5,<2
+matplotlib>=3.8,<4
+polars>=1.30,<3
+pyarrow>=17
+pvlib>=0.11,<1
+holidays>=0.63,<1
+requests>=2.32,<3
+tzdata>=2025.2

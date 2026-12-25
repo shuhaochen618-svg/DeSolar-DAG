@@ -1,0 +1,13 @@
+family,dataset,protocol,pred_len,split,proposed,baseline,dm_stat,p_value,mean_mae_diff,n_origins,l_dm,bh_q_value,sig_q05,sig_q01,proposed_better_q05
+proto_c,feederbw_1h,C,24,seen,desolar_dag,dag,0.508,0.611826823724252,0.01771,304,1,0.6674474440628203,False,False,False
+proto_c,feederbw_1h,C,24,seen,desolar_dag,dag_large,0.3524,0.7248103630711613,0.01267,304,1,0.7248103630711613,False,False,False
+proto_c,feederbw_1h,C,24,seen,desolar_dag,lightgbm,-3.4972,0.0005404729920070301,-0.11951,304,1,0.006485675904084361,True,True,True
+proto_c,feederbw_1h,C,24,seen,desolar_dag,srsnet,-1.5275,0.12769212968961563,-0.04666,304,1,0.25538425937923126,False,False,False
+proto_c,feederbw_1h,C,24,seen,desolar_dag,tide,-1.8405,0.06666595938867274,-0.06381,304,1,0.19999787816601822,False,False,False
+proto_c,feederbw_1h,C,24,seen,desolar_dag,timexer,-2.176,0.03032810225835829,-0.06592,304,1,0.18196861355014973,False,False,False
+proto_c,feederbw_1h,C,24,unseen,desolar_dag,dag,0.8841,0.37732769266391397,0.03466,304,1,0.565991538995871,False,False,False
+proto_c,feederbw_1h,C,24,unseen,desolar_dag,dag_large,0.527,0.5985686474659377,0.02126,304,1,0.6674474440628203,False,False,False
+proto_c,feederbw_1h,C,24,unseen,desolar_dag,lightgbm,-1.6617,0.09760237663759183,-0.06124,304,1,0.23424570393022037,False,False,False
+proto_c,feederbw_1h,C,24,unseen,desolar_dag,srsnet,-0.6324,0.5276187217467037,-0.02086,304,1,0.6674474440628203,False,False,False
+proto_c,feederbw_1h,C,24,unseen,desolar_dag,tide,-1.8754,0.06170488096394128,-0.07166,304,1,0.19999787816601822,False,False,False
+proto_c,feederbw_1h,C,24,unseen,desolar_dag,timexer,-1.4235,0.15562490974657792,-0.04622,304,1,0.2667855595655621,False,False,False

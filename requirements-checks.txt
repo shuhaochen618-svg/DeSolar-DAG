@@ -1,0 +1,5 @@
+# CPU unit tests and offline statistical verification
+numpy>=1.26,<3
+scipy>=1.14,<2
+pandas>=2.2,<3
+torch>=2.6,<3

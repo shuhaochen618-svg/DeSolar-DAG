@@ -1,0 +1,75 @@
+{
+  "model_tag": "desolar_dag_H24",
+  "all_feeders": {
+    "n": 200,
+    "spearman_rho": 0.9291,
+    "spearman_p": 1.7934277466435773e-87,
+    "pearson_r": 0.9196,
+    "pearson_p": 2.643135911106593e-82,
+    "r2_linear": 0.8458
+  },
+  "seen_feeders": {
+    "n": 168,
+    "spearman_rho": 0.932,
+    "spearman_p": 4.563134419037671e-75,
+    "pearson_r": 0.918,
+    "pearson_p": 1.433449347688534e-68,
+    "r2_linear": 0.8427
+  },
+  "unseen_lockbox_feeders": {
+    "n": 32,
+    "spearman_rho": 0.9215,
+    "spearman_p": 7.387388042283119e-14,
+    "pearson_r": 0.9413,
+    "pearson_p": 1.0783602644602324e-15,
+    "r2_linear": 0.8861
+  },
+  "true_zero_pv_feeders": {
+    "n": 24,
+    "n_seen": 21,
+    "n_unseen": 3,
+    "kappa_kw_mean": 5.0604,
+    "kappa_kw_median": 4.8078,
+    "kappa_kw_std": 2.7455,
+    "kappa_kw_p90": 8.6842,
+    "kappa_kw_max": 10.7278,
+    "gamma_pv_mean": 0.7561,
+    "feeder_ids": [
+      "feeder_005",
+      "feeder_013",
+      "feeder_015",
+      "feeder_035",
+      "feeder_037",
+      "feeder_041",
+      "feeder_043",
+      "feeder_060",
+      "feeder_070",
+      "feeder_074",
+      "feeder_091",
+      "feeder_105",
+      "feeder_106",
+      "feeder_113",
+      "feeder_126",
+      "feeder_133",
+      "feeder_165",
+      "feeder_170",
+      "feeder_171",
+      "feeder_179",
+      "feeder_188",
+      "feeder_189",
+      "feeder_195",
+      "feeder_200"
+    ]
+  },
+  "c1_load_dominated_audit": {
+    "display_label": "C1: Load-Dominated (Low-PV)",
+    "n_total": 46,
+    "n_pv_zero": 18,
+    "n_pv_pos": 28,
+    "oracle_pv_kw_median": 7.8,
+    "oracle_pv_kw_mean": 14.4606,
+    "oracle_pv_kw_max": 100.0,
+    "kappa_kw_mean": 14.9517,
+    "kappa_kw_median": 9.1631
+  }
+}
